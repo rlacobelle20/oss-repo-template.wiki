@@ -15,6 +15,7 @@ https://www.educationalappstore.com/app/lingua-ly-learn-a-language-make-it-your-
 
 
 Potential technologies you will use in your project; or any ideas about how where your technology might fit.
-
+This would ideally be a chrome extension/edge extension. I have helped code a chrome extension in the past, and that code was useable for both the chrome browser and the edge browser. Ideally, I would prefer to use Python, however, I think this project will end up being in JavaScript and will use HTML and CSS. JavaScript is the easiest language, in my opinion, to write a chrome extension in. However, in the next coming weeks, if I can find a way to do it in Python, I will code this in Python.
 
 The end product or goal.
+My end goal for this project is to have a chrome extension capable of helping people directly translate individual words on the webpage they are on into another language. I am hoping this can be accomplished by either highlighting over an individual word and having that be translated using either google translate, an online dictionary, or from a database of words.
