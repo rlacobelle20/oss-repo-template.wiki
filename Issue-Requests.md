@@ -6,3 +6,4 @@
 6. [Meta Careers](https://github.com/darkreader/darkreader/issues/9590)
 7. [Two Sigma](https://github.com/darkreader/darkreader/issues/9591)
 8. [AWS](https://github.com/darkreader/darkreader/issues/9592)
+9. [Overleaf](https://github.com/darkreader/darkreader/issues/9593)
