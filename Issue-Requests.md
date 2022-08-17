@@ -9,3 +9,4 @@
 9. [Overleaf](https://github.com/darkreader/darkreader/issues/9593)
 10. [JP Morgan](https://github.com/darkreader/darkreader/issues/9594)
 11. [Microsoft](https://github.com/darkreader/darkreader/issues/9597)
+12. [Apple Store](https://github.com/darkreader/darkreader/issues/9599)
