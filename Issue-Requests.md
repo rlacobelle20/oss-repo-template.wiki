@@ -1,0 +1,8 @@
+[Dropbox](https://github.com/darkreader/darkreader/issues/9574)
+[Google Slides/Google Docs](https://github.com/darkreader/darkreader/issues/9578)
+[Wikipedia](https://github.com/darkreader/darkreader/issues/9577)
+[Box Notes](https://github.com/darkreader/darkreader/issues/9575)
+[Blackboard (LMS)](https://github.com/darkreader/darkreader/issues/9576)
+[Meta Careers](https://github.com/darkreader/darkreader/issues/9590)
+[Two Sigma](https://github.com/darkreader/darkreader/issues/9591)
+[AWS](https://github.com/darkreader/darkreader/issues/9592)
